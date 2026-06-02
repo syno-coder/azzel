@@ -1,0 +1,41 @@
+[
+  {
+    "id": "sub_1",
+    "subscriber_ig_id": "user_a1",
+    "subscriber_username": "foodie_sarah",
+    "is_follower": true,
+    "first_interaction_at": "2026-05-28T10:30:35.276Z",
+    "last_interaction_at": "2026-06-02T10:18:35.276Z",
+    "interaction_count": 3,
+    "tags": [
+      "interested_in_ebook",
+      "active_commenter"
+    ]
+  },
+  {
+    "id": "sub_2",
+    "subscriber_ig_id": "user_b2",
+    "subscriber_username": "bakes_and_cakes",
+    "is_follower": false,
+    "first_interaction_at": "2026-06-02T09:42:35.276Z",
+    "last_interaction_at": "2026-06-02T09:42:35.276Z",
+    "interaction_count": 1,
+    "tags": [
+      "unfollowed",
+      "lead_magnet_attempt"
+    ]
+  },
+  {
+    "id": "sub_3",
+    "subscriber_ig_id": "user_c3",
+    "subscriber_username": "kitchen_adventures",
+    "is_follower": true,
+    "first_interaction_at": "2026-05-21T10:30:35.276Z",
+    "last_interaction_at": "2026-06-02T07:00:35.276Z",
+    "interaction_count": 8,
+    "tags": [
+      "coupon_user",
+      "vip_customer"
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "log_1",
+    "recipient_username": "foodie_sarah",
+    "recipient_ig_id": "user_a1",
+    "automation_id": "auto_1",
+    "automation_name": "E-Book Comment Promo",
+    "trigger_type": "comment",
+    "trigger_comment": "Delicious! Send RECIPE recipe please!",
+    "message_sent": "Here is your exclusive Free Recipe Booklet! 📖 Inside you'll find 15 quick, restaurant-quality dinners...",
+    "was_follower": true,
+    "status": "sent",
+    "sent_at": "2026-06-02T10:25:35.276Z"
+  },
+  {
+    "id": "log_2",
+    "recipient_username": "bakes_and_cakes",
+    "recipient_ig_id": "user_b2",
+    "automation_id": "auto_1",
+    "automation_name": "E-Book Comment Promo",
+    "trigger_type": "comment",
+    "trigger_comment": "Perfect! recipe cookbook",
+    "message_sent": "Hey! 👨‍🍳 I’d love to send you the free Recipe Booklet, but it looks like you don't follow me yet. Tap follow...",
+    "was_follower": false,
+    "status": "skipped",
+    "error_message": "Follower gating alternate message dispatched",
+    "sent_at": "2026-06-02T02:30:35.276Z"
+  },
+  {
+    "id": "log_3",
+    "recipient_username": "kitchen_adventures",
+    "recipient_ig_id": "user_c3",
+    "automation_id": "auto_2",
+    "automation_name": "VIP Discount DM Keyword",
+    "trigger_type": "dm_keyword",
+    "trigger_comment": "VIPCODE",
+    "message_sent": "Congratulations! 💖 Here is your VIP customer discount code for 20% off our cookbooks: SWEETVIP20. Code expires soon!",
+    "was_follower": true,
+    "status": "sent",
+    "sent_at": "2026-06-02T09:30:35.276Z"
+  }
+]

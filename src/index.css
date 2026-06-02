@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Animations custom classes */
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.pulsing-glow {
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+
+/* GLOBAL LIGHT THEME STYLES AND OVERRIDES */
+body.light,
+.light {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+.light .bg-\[\#0f172a\],
+.light .bg-\[\#0b0f19\],
+.light .bg-\[\#090d16\] {
+  background-color: #f8fafc !important;
+}
+
+.light .bg-slate-950,
+.light .bg-slate-900,
+.light .bg-\[\#0b0c10\],
+.light .bg-\[\#0d0e12\],
+.light .bg-\[\#111\] {
+  background-color: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+.light .bg-white\/5 {
+  background-color: rgba(15, 23, 42, 0.03) !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+.light .bg-slate-900\/40,
+.light .bg-slate-900\/60,
+.light .bg-slate-950\/30,
+.light .bg-slate-950\/60,
+.light .bg-slate-950\/80,
+.light .bg-\[\#020617\]\/40,
+.light .bg-\[\#020617\]\/55 {
+  background-color: rgba(15, 23, 42, 0.02) !important;
+  border-color: rgba(15, 23, 42, 0.06) !important;
+}
+
+.light .bg-slate-950\/50,
+.light .bg-slate-950\/90,
+.light .bg-black\/40,
+.light .bg-black\/50,
+.light .bg-slate-800\/80 {
+  background-color: rgba(15, 23, 42, 0.04) !important;
+}
+
+.light .border-white\/10,
+.light .border-white\/15,
+.light .border-white\/5,
+.light .border-slate-750,
+.light .border-slate-800,
+.light .border-slate-850,
+.light .border-slate-900,
+.light .border-slate-950 {
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+/* Typography Overrides */
+.light .text-white,
+.light .text-slate-100 {
+  color: #0f172a !important;
+}
+
+.light .text-slate-200,
+.light .text-slate-300,
+.light .text-slate-350 {
+  color: #334155 !important;
+}
+
+.light .text-slate-400,
+.light .text-slate-405 {
+  color: #475569 !important;
+}
+
+.light .text-slate-500 {
+  color: #64748b !important;
+}
+
+/* Interactive elements */
+.light .hover\:bg-white\/10:hover {
+  background-color: rgba(15, 23, 42, 0.06) !important;
+}
+
+.light .hover\:bg-white\/5:hover {
+  background-color: rgba(15, 23, 42, 0.04) !important;
+}
+
+/* Sidebar Profile adjustment */
+.light aside.lg\:flex {
+  background-color: rgba(15, 23, 42, 0.02) !important;
+  border-right: 1px solid rgba(15, 23, 42, 0.08) !important;
+}
+
+/* Exception for simulator dark-realism preservation */
+.light #interactive-simulator-anchor,
+.light #interactive-simulator-anchor .bg-slate-950\/90,
+.light #interactive-simulator-anchor .bg-slate-900\/60,
+.light #interactive-simulator-anchor .bg-slate-900\/40,
+.light #interactive-simulator-anchor .bg-black\/50,
+.light #interactive-simulator-anchor .bg-black\/40 {
+  background-color: #090e1a !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.light #interactive-simulator-anchor .bg-white\/5 {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.light #interactive-simulator-anchor .border-white\/10 {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.light #interactive-simulator-anchor .text-white,
+.light #interactive-simulator-anchor .text-slate-100,
+.light #interactive-simulator-anchor .text-slate-200,
+.light #interactive-simulator-anchor .text-slate-300 {
+  color: #f1f5f9 !important;
+}
+
+.light #interactive-simulator-anchor .text-slate-400 {
+  color: #94a3b8 !important;
+}
+
+.light #interactive-simulator-anchor .text-slate-500 {
+  color: #64748b !important;
+}
+
+/* Subtle gradient filters */
+.light .blur-\[120px\],
+.light .blur-\[130px\],
+.light .blur-\[100px\] {
+  opacity: 0.12 !important;
+}

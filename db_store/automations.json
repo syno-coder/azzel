@@ -1,0 +1,101 @@
+[
+  {
+    "id": "auto_1",
+    "name": "E-Book Comment Promo",
+    "status": "active",
+    "trigger_type": "comment",
+    "trigger_source": "any_post",
+    "trigger_keywords": [
+      "RECIPE",
+      "COOKBOOK",
+      "EBOOK"
+    ],
+    "keyword_match_type": "contains",
+    "trigger_on_any_comment": false,
+    "require_follow": true,
+    "not_follower_action": "send_follow_message",
+    "not_follower_message": "Hey! 👨‍🍳 I’d love to send you the free Recipe Booklet, but it looks like you don't follow me yet. Tap follow and reply 'RECIPE' again to get it instantly!",
+    "dm_message": "Here is your exclusive Free Recipe Booklet! 📖 Inside you'll find 15 quick, restaurant-quality dinners that you can whip up in under 30 minutes. Let me know which one you make first!",
+    "dm_message_type": "button",
+    "dm_buttons": [
+      {
+        "title": "Download PDF",
+        "url": "https://example.com/free-recipe-ebook.pdf",
+        "type": "web_url"
+      },
+      {
+        "title": "View Menu Online",
+        "url": "https://example.com/menu",
+        "type": "web_url"
+      }
+    ],
+    "auto_reply_comment": true,
+    "comment_reply_text": "Just sent you a DM with the download link! 📬 Check your messages!",
+    "hide_trigger_comment": false,
+    "dm_sent_count": 342,
+    "unique_users_only": true,
+    "cooldown_hours": 24,
+    "schedule_enabled": false,
+    "created_at": "2026-05-27T10:30:35.276Z",
+    "updated_at": "2026-05-27T10:30:35.276Z",
+    "ig_account_id": "acc_1"
+  },
+  {
+    "id": "auto_2",
+    "name": "VIP Discount DM Keyword",
+    "status": "active",
+    "trigger_type": "dm_keyword",
+    "trigger_keywords": [
+      "VIPCODE",
+      "DISCOUNT"
+    ],
+    "keyword_match_type": "exact",
+    "trigger_on_any_comment": false,
+    "require_follow": false,
+    "not_follower_action": "skip",
+    "not_follower_message": "",
+    "dm_message": "Congratulations! 💖 Here is your VIP customer discount code for 20% off our cookbooks: SWEETVIP20. Code expires soon!",
+    "dm_message_type": "text",
+    "dm_buttons": [],
+    "auto_reply_comment": false,
+    "comment_reply_text": "",
+    "hide_trigger_comment": false,
+    "dm_sent_count": 145,
+    "unique_users_only": true,
+    "cooldown_hours": 48,
+    "schedule_enabled": false,
+    "created_at": "2026-05-30T10:30:35.276Z",
+    "updated_at": "2026-05-30T10:30:35.276Z",
+    "ig_account_id": "acc_1"
+  },
+  {
+    "id": "auto_3",
+    "name": "AI Autopilot Conversational Agent",
+    "status": "paused",
+    "trigger_type": "comment",
+    "trigger_source": "any_post",
+    "trigger_keywords": [
+      "HELP",
+      "ASK",
+      "QUESTION"
+    ],
+    "keyword_match_type": "contains",
+    "trigger_on_any_comment": true,
+    "require_follow": true,
+    "not_follower_action": "skip",
+    "not_follower_message": "",
+    "dm_message": "AI_AUTOPILOT_PILOT",
+    "dm_message_type": "text",
+    "dm_buttons": [],
+    "auto_reply_comment": true,
+    "comment_reply_text": "Just sent you a personal DM to answer your query! Let me know if you need more tips! 🙌",
+    "hide_trigger_comment": false,
+    "dm_sent_count": 89,
+    "unique_users_only": false,
+    "cooldown_hours": 1,
+    "schedule_enabled": false,
+    "created_at": "2026-05-23T10:30:35.276Z",
+    "updated_at": "2026-05-31T10:30:35.276Z",
+    "ig_account_id": "acc_1"
+  }
+]
